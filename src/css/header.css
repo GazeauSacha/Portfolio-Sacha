@@ -72,6 +72,9 @@
       align-items: center;
     }
   }
+  .hamburger--menu {
+    display: none;
+  }
   .navigation--items {
     gap: 2rem;
   }

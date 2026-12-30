@@ -11,3 +11,12 @@
 @import url("hamburger.css");
 @import url("fun-fact.css");
 @import url("animation.css");
+
+
+body {
+    background-color: var(--color-background);
+    margin: 0 6rem;
+}
+main { 
+    padding: 0 2rem;
+}
